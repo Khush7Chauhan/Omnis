@@ -10,7 +10,6 @@ import Typography from '@mui/material/Typography';
 import HomeIcon from '@mui/icons-material/Home';
 
 import { IconButton } from '@mui/material';
-
 export default function History() {
 
 
@@ -27,7 +26,7 @@ export default function History() {
                 const history = await getHistoryOfUser();
                 setMeetings(history);
             } catch {
-
+                // IMPLEMENT SNACKBAR
             }
         }
 
