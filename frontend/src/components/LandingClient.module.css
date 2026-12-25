@@ -1,0 +1,101 @@
+.page {
+  min-height: 100vh;
+  width: 100%;
+  background: url("/background.png") center / cover no-repeat;
+  color: white;
+}
+
+.nav {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  padding: 1.6rem 1.2rem;
+}
+
+.navHeader h2 {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.navList {
+  align-items: center;
+  display: flex;
+  gap: 1.6rem;
+}
+
+.navLink,
+.navButton {
+  background: none;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  text-decoration: none;
+}
+
+.main {
+  align-items: center;
+  display: flex;
+  height: 80vh;
+  justify-content: space-between;
+  padding-inline: 3rem;
+}
+
+.copy {
+  font-size: 2.2rem;
+}
+
+.copy h1 span {
+  color: #ff9839;
+}
+
+.getStarted {
+  background: #d97500;
+  border-radius: 20px;
+  color: white;
+  display: inline-block;
+  font-size: 1.7rem;
+  margin-top: 1.9rem;
+  padding: 1rem;
+  text-decoration: none;
+}
+
+.visual {
+  display: flex;
+  justify-content: center;
+}
+
+.mobileImage {
+  height: min(70vh, 700px);
+  object-fit: contain;
+  width: auto;
+}
+
+@media (max-width: 640px) {
+  .nav {
+    align-items: flex-start;
+    gap: 1.25rem;
+  }
+
+  .navList {
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: flex-end;
+  }
+
+  .main {
+    flex-direction: column;
+    height: auto;
+    min-height: 80vh;
+    padding: 2rem 1.5rem;
+    text-align: center;
+  }
+
+  .copy {
+    font-size: 1.5rem;
+  }
+
+  .mobileImage {
+    height: min(45vh, 370px);
+  }
+}
