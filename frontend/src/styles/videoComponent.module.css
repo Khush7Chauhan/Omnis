@@ -37,6 +37,15 @@
   border-radius: 10px;
 }
 
+.videoTile {
+  width: min(40vw, 640px);
+  height: min(45vh, 360px);
+  min-width: min(280px, 80vw);
+  background: #000;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
 .chatRoom {
   position: absolute;
   height: 90vh;
